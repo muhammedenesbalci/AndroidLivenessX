@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/Liveliness.iml" filepath="$PROJECT_DIR$/.idea/modules/Liveliness.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/FaceDetection/Liveliness.FaceDetection.iml" filepath="$PROJECT_DIR$/.idea/modules/FaceDetection/Liveliness.FaceDetection.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/FaceDetection/Liveliness.FaceDetection.androidTest.iml" filepath="$PROJECT_DIR$/.idea/modules/FaceDetection/Liveliness.FaceDetection.androidTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/FaceDetection/Liveliness.FaceDetection.main.iml" filepath="$PROJECT_DIR$/.idea/modules/FaceDetection/Liveliness.FaceDetection.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/FaceDetection/Liveliness.FaceDetection.unitTest.iml" filepath="$PROJECT_DIR$/.idea/modules/FaceDetection/Liveliness.FaceDetection.unitTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/Liveliness.app.iml" filepath="$PROJECT_DIR$/.idea/modules/app/Liveliness.app.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/Liveliness.app.androidTest.iml" filepath="$PROJECT_DIR$/.idea/modules/app/Liveliness.app.androidTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/Liveliness.app.main.iml" filepath="$PROJECT_DIR$/.idea/modules/app/Liveliness.app.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/Liveliness.app.unitTest.iml" filepath="$PROJECT_DIR$/.idea/modules/app/Liveliness.app.unitTest.iml" />
+    </modules>
+  </component>
+</project>
